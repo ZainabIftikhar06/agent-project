@@ -2,8 +2,6 @@
 
 A production-grade, stateful multi-agent system built with **LangGraph**, **FastAPI**, and **SQLite Persistence**. Features dynamic supervisor routing, safe mathematical tool execution (`numexpr`), strict Pydantic input validation, and thread-based memory checkpointing.
 
-🔗 **Live Deployment**: *Deploying on Render (Link Updating...)*
-
 ---
 
 ## 📌 Project Overview: What Was Built & Why?
